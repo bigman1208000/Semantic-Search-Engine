@@ -14,7 +14,7 @@ Build a Semantic Search Engine with LangChain, Chroma, Python, Streamlit, and Op
 
 # Cloning
 
-1. To clone the repo run this in your terminal: `git clone https://github.com/AbeTavarez/Semantic-Search-Engine.git`
+1. To clone the repo run this in your terminal: `git clone https://github.com/bigman1208000/Semantic-Search-Engine.git`
 
 2. Create a `.env` file and add the OpenAI environment variable and API key: `OPENAI_API_KEY=add-your-key-here`
 
